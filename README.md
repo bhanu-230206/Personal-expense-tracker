@@ -1,73 +1,83 @@
-Personal Expense Tracker 💰
+# Personal Expense Tracker 💰
 
-A simple and user-friendly web application built using Python to manage and track daily expenses.
+A simple and user-friendly web application built with Python and Streamlit to manage and track daily expenses.
 
-📌 Project Description
+## 📌 Project Description
 
-The Personal Expense Tracker helps users record their daily expenses, store expense details in a database, and monitor their spending through summaries and visualizations.
+Personal Expense Tracker helps you record daily expenses, store them in a SQLite database, and monitor your spending through summaries and a category-wise chart.
 
-✨ Features
+## ✨ Features
 
-- Add new expenses.
-- Select expense dates.
-- Choose expense categories.
-- Enter expense descriptions.
-- Enter expense amounts.
-- Store expense records using SQLite database.
-- View total expenditure.
-- View complete expense history.
-- Visualize category-wise expenses using a bar chart.
-- Validate expense amounts before saving.
+- Add expenses with date, category, description and amount
+- Validate amounts before saving
+- Store records in a SQLite database
+- View total expenditure
+- View complete expense history
+- Visualize category-wise spending with a bar chart
 
-🛠️ Technologies Used
+## 📸 Screenshots
+
+### 1. Expense Entry Form
+![Expense Entry Form](expense-form.png)
+
+### 2. Expense Summary
+![Expense Summary](expense-summary.png)
+
+### 3. Expense History
+![Expense History](expense-history.png)
+
+## 🛠️ Technologies Used
 
 - Python
 - Streamlit
 - SQLite
 - Pandas
 
-📂 Project Structure
+## 📂 Project Structure
 
+```text
 Personal-expense-tracker/
-│
 ├── app.py
 ├── requirements.txt
+├── expense-form.png
+├── expense-summary.png
+├── expense-history.png
 └── README.md
+```
 
-⚙️ Installation and Setup
+## ⚙️ Installation and Setup
+
+**Prerequisite:** Python 3 and Git installed.
 
 1. Clone the repository:
 
-git clone https://github.com/bhanu-230206/Personal-expense-tracker.git
+   ```bash
+   git clone https://github.com/bhanu-230206/Personal-expense-tracker.git
+   ```
 
 2. Open the project folder:
 
-cd Personal-expense-tracker
+   ```bash
+   cd Personal-expense-tracker
+   ```
 
 3. Install the required libraries:
 
-pip install -r requirements.txt
+   ```bash
+   pip install -r requirements.txt
+   ```
 
 4. Run the application:
 
-streamlit run app.py
+   ```bash
+   streamlit run app.py
+   ```
 
-🗄️ Database
+## 🗄️ Database
 
-SQLite is used to store expense details such as date, category, description, and amount. The database table is created automatically when the application runs.
-## 📸 Project Screenshots
+SQLite stores each expense's date, category, description and amount. The database table is created automatically when the application runs.
 
-1. Expense Entry Form
-![Expense Entry Form](expense-form.png)
+## 👩‍💻 Author
 
- 2. Expense Summary
-![Expense Summary](expense-summary.png)
-
- 3. Expense History
-![Expense History](expense-history.png)
-
-👩‍💻 Author
-
-Bhanu
-
-GitHub: https://github.com/bhanu-230206
+**Bhanu**
+GitHub: [bhanu-230206](https://github.com/bhanu-230206)
