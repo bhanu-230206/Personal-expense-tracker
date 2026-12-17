@@ -55,6 +55,16 @@ streamlit run app.py
 🗄️ Database
 
 SQLite is used to store expense details such as date, category, description, and amount. The database table is created automatically when the application runs.
+## 📸 Project Screenshots
+
+1. Expense Entry Form
+![Expense Entry Form](expense-form.png)
+
+ 2. Expense Summary
+![Expense Summary](expense-summary.png)
+
+ 3. Expense History
+![Expense History](expense-history.png)
 
 👩‍💻 Author
 
